@@ -1,0 +1,1612 @@
+[
+  {
+    "id": "track01_neon_expressway",
+    "title": "Neon Expressway '85 (8 PM)",
+    "subtitle": "8 PM \u00b7 Twilight ramp onto the Tokyo Bayshore Route",
+    "theme": "bayshore",
+    "blurb": "Wide analog Synthwave opener \u2014 Roland MKS-70 warm pad, pulsing Cybersoda synthwave bass, tape-saturated 16th arps, Soft 80s Brass swells, DX7 bell melody, and Dragonfly Plate snare.",
+    "downloadName": "01_Neon_Expressway_85_8PM.mp3",
+    "audio": "audio/01_Neon_Expressway_85_8PM.mp3",
+    "bpm": 104,
+    "key": "Am",
+    "bars": 52,
+    "duration": 123.2,
+    "lufs": -14.0,
+    "peakDb": -0.88,
+    "sections": [
+      {
+        "name": "Twilight Intro",
+        "startBar": 1
+      },
+      {
+        "name": "Groove Drop",
+        "startBar": 5
+      },
+      {
+        "name": "Verse 1",
+        "startBar": 9
+      },
+      {
+        "name": "Chorus 1",
+        "startBar": 17
+      },
+      {
+        "name": "Midnight Drift",
+        "startBar": 25
+      },
+      {
+        "name": "Verse 2",
+        "startBar": 29
+      },
+      {
+        "name": "Final Chorus",
+        "startBar": 37
+      },
+      {
+        "name": "Sunset Tail",
+        "startBar": 49
+      }
+    ],
+    "tracks": [
+      {
+        "name": "MKS-70 Warm Pad",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            53
+          ]
+        ]
+      },
+      {
+        "name": "Synthwave Bass",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            5,
+            25
+          ],
+          [
+            29,
+            49
+          ]
+        ]
+      },
+      {
+        "name": "Taped Plucks",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            51
+          ]
+        ]
+      },
+      {
+        "name": "Soft 80s Brass",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            17,
+            25
+          ],
+          [
+            37,
+            49
+          ]
+        ]
+      },
+      {
+        "name": "DX7 EP Bell",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            53
+          ]
+        ]
+      },
+      {
+        "name": "LinnDrum + Plate",
+        "instrument": "Surge XT + Plate",
+        "kind": "drums",
+        "spans": [
+          [
+            5,
+            25
+          ],
+          [
+            29,
+            49
+          ]
+        ]
+      }
+    ],
+    "peaks": [
+      0.448,
+      0.534,
+      0.591,
+      0.514,
+      0.456,
+      0.426,
+      0.58,
+      0.39,
+      0.362,
+      0.945,
+      0.971,
+      0.943,
+      0.957,
+      0.958,
+      0.773,
+      0.968,
+      0.962,
+      0.97,
+      0.812,
+      0.971,
+      0.977,
+      0.949,
+      0.947,
+      0.663,
+      0.974,
+      0.956,
+      0.992,
+      0.838,
+      0.955,
+      0.891,
+      1.0,
+      0.777,
+      0.977,
+      0.963,
+      0.97,
+      0.783,
+      0.911,
+      0.953,
+      0.854,
+      0.972,
+      0.914,
+      0.974,
+      0.93,
+      0.96,
+      0.766,
+      0.912,
+      0.922,
+      0.979,
+      0.766,
+      0.953,
+      0.796,
+      0.962,
+      0.652,
+      0.885,
+      0.889,
+      0.886,
+      0.805,
+      0.926,
+      0.805,
+      0.937,
+      0.958,
+      0.622,
+      0.988,
+      0.265,
+      0.387,
+      0.298,
+      0.321,
+      0.23,
+      0.209,
+      0.366,
+      0.283,
+      0.256,
+      0.815,
+      0.881,
+      0.949,
+      0.955,
+      0.918,
+      0.722,
+      0.964,
+      0.875,
+      0.961,
+      0.967,
+      0.605,
+      0.966,
+      0.926,
+      0.948,
+      0.831,
+      0.989,
+      0.953,
+      0.914,
+      0.701,
+      0.958,
+      0.911,
+      0.985,
+      0.944,
+      0.966,
+      0.895,
+      0.937,
+      0.879,
+      0.917,
+      0.91,
+      0.946,
+      0.882,
+      0.715,
+      0.883,
+      0.901,
+      0.973,
+      0.607,
+      0.958,
+      0.929,
+      0.855,
+      0.655,
+      0.922,
+      0.933,
+      0.937,
+      0.649,
+      0.96,
+      0.952,
+      0.912,
+      0.962,
+      0.868,
+      0.951,
+      0.988,
+      0.861,
+      0.63,
+      0.957,
+      0.321,
+      0.352,
+      0.296,
+      0.238,
+      0.267,
+      0.25,
+      0.205,
+      0.277,
+      0.269,
+      0.2,
+      0.227,
+      0.063,
+      0.004,
+      0.0
+    ]
+  },
+  {
+    "id": "track02_ginza_rain",
+    "title": "Ginza Rain & Chrome (9 PM)",
+    "subtitle": "9 PM \u00b7 Wet asphalt neon & warm Juno swells",
+    "theme": "ginza",
+    "blurb": "Moody 98 BPM rainy-night Tokyo cruiser \u2014 lush Roland Juno pad, rubbery analog bass, sparkling Bell Pad & EP 1 raindrops, Dragonfly Hall reflections, and soft windowpane rain.",
+    "downloadName": "02_Ginza_Rain_and_Chrome_9PM.mp3",
+    "audio": "audio/02_Ginza_Rain_and_Chrome_9PM.mp3",
+    "bpm": 98,
+    "key": "Dm",
+    "bars": 48,
+    "duration": 120.75,
+    "lufs": -14.0,
+    "peakDb": -0.95,
+    "sections": [
+      {
+        "name": "Rain Intro",
+        "startBar": 1
+      },
+      {
+        "name": "Neon Groove",
+        "startBar": 5
+      },
+      {
+        "name": "Chorus 1",
+        "startBar": 13
+      },
+      {
+        "name": "Glass Breakdown",
+        "startBar": 21
+      },
+      {
+        "name": "Verse 2",
+        "startBar": 25
+      },
+      {
+        "name": "Chorus 2",
+        "startBar": 33
+      },
+      {
+        "name": "Rain Fade",
+        "startBar": 45
+      }
+    ],
+    "tracks": [
+      {
+        "name": "Juno Warm Pad",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            49
+          ]
+        ]
+      },
+      {
+        "name": "Rubber Bass",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            5,
+            21
+          ],
+          [
+            25,
+            45
+          ]
+        ]
+      },
+      {
+        "name": "Taped Plucks",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            47
+          ]
+        ]
+      },
+      {
+        "name": "Bell Pad",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            13,
+            21
+          ],
+          [
+            33,
+            45
+          ]
+        ]
+      },
+      {
+        "name": "Vintage EP 1",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            49
+          ]
+        ]
+      },
+      {
+        "name": "LinnDrum + Plate",
+        "instrument": "Surge XT + Plate",
+        "kind": "drums",
+        "spans": [
+          [
+            5,
+            21
+          ],
+          [
+            25,
+            45
+          ]
+        ]
+      }
+    ],
+    "peaks": [
+      0.718,
+      0.694,
+      0.674,
+      0.58,
+      0.478,
+      0.714,
+      0.616,
+      0.483,
+      0.604,
+      0.598,
+      0.995,
+      0.967,
+      0.935,
+      0.993,
+      0.965,
+      0.824,
+      0.995,
+      0.99,
+      0.95,
+      0.987,
+      0.984,
+      0.772,
+      0.979,
+      0.996,
+      0.968,
+      0.761,
+      0.987,
+      0.973,
+      0.787,
+      0.942,
+      0.955,
+      0.981,
+      0.733,
+      1.0,
+      0.918,
+      0.811,
+      0.93,
+      0.966,
+      0.846,
+      0.956,
+      0.919,
+      0.955,
+      0.719,
+      0.942,
+      0.955,
+      0.692,
+      0.946,
+      0.948,
+      0.968,
+      0.879,
+      0.927,
+      0.93,
+      0.812,
+      0.956,
+      0.982,
+      0.716,
+      0.955,
+      0.381,
+      0.254,
+      0.47,
+      0.374,
+      0.274,
+      0.363,
+      0.338,
+      0.287,
+      0.385,
+      0.372,
+      0.907,
+      0.985,
+      0.633,
+      0.993,
+      0.983,
+      0.609,
+      0.958,
+      0.987,
+      0.993,
+      0.607,
+      0.998,
+      0.98,
+      0.667,
+      0.978,
+      0.963,
+      0.587,
+      0.955,
+      0.979,
+      0.997,
+      0.608,
+      0.975,
+      0.994,
+      0.658,
+      0.997,
+      0.907,
+      0.962,
+      0.773,
+      0.979,
+      0.957,
+      0.618,
+      0.986,
+      0.977,
+      0.641,
+      0.983,
+      0.971,
+      0.983,
+      0.825,
+      0.994,
+      0.94,
+      0.694,
+      0.946,
+      0.994,
+      0.811,
+      0.93,
+      0.923,
+      0.893,
+      0.635,
+      0.944,
+      0.96,
+      0.575,
+      0.982,
+      0.942,
+      0.952,
+      0.636,
+      0.96,
+      0.98,
+      0.591,
+      0.957,
+      0.319,
+      0.193,
+      0.51,
+      0.384,
+      0.236,
+      0.443,
+      0.339,
+      0.255,
+      0.386,
+      0.346,
+      0.182,
+      0.15,
+      0.012,
+      0.007,
+      0.003
+    ]
+  },
+  {
+    "id": "track03_shibuya_drive",
+    "title": "Shibuya Midnight Drive (11 PM)",
+    "subtitle": "11 PM \u00b7 Neon crosswalks & driving octave bass",
+    "theme": "shibuya",
+    "blurb": "Upbeat 112 BPM Tokyo Synth-Pop cruiser \u2014 Cyber Pad wash, Wide Bassline octave pulse, Roland JX-10 Double Brass chorus swells, sparkling EP 2 hooks, and punchy 909ish drums.",
+    "downloadName": "03_Shibuya_Midnight_Drive_11PM.mp3",
+    "audio": "audio/03_Shibuya_Midnight_Drive_11PM.mp3",
+    "bpm": 112,
+    "key": "Em",
+    "bars": 56,
+    "duration": 123.2,
+    "lufs": -14.0,
+    "peakDb": -0.93,
+    "sections": [
+      {
+        "name": "Crosswalk Intro",
+        "startBar": 1
+      },
+      {
+        "name": "Drive Drop",
+        "startBar": 5
+      },
+      {
+        "name": "Chorus 1",
+        "startBar": 17
+      },
+      {
+        "name": "Arcade Break",
+        "startBar": 25
+      },
+      {
+        "name": "Verse 2",
+        "startBar": 29
+      },
+      {
+        "name": "Final Chorus",
+        "startBar": 41
+      },
+      {
+        "name": "Midnight Outro",
+        "startBar": 53
+      }
+    ],
+    "tracks": [
+      {
+        "name": "Juno Synth Pad",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            57
+          ]
+        ]
+      },
+      {
+        "name": "Wide Octave Bass",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            5,
+            25
+          ],
+          [
+            29,
+            53
+          ]
+        ]
+      },
+      {
+        "name": "Taped Plucks",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            55
+          ]
+        ]
+      },
+      {
+        "name": "JX-10 Brass",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            17,
+            25
+          ],
+          [
+            41,
+            53
+          ]
+        ]
+      },
+      {
+        "name": "Vintage EP 2",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            57
+          ]
+        ]
+      },
+      {
+        "name": "LinnDrum + Plate",
+        "instrument": "Surge XT + Plate",
+        "kind": "drums",
+        "spans": [
+          [
+            5,
+            25
+          ],
+          [
+            29,
+            53
+          ]
+        ]
+      }
+    ],
+    "peaks": [
+      0.486,
+      0.609,
+      0.552,
+      0.448,
+      0.445,
+      0.507,
+      0.413,
+      0.499,
+      0.394,
+      0.983,
+      0.991,
+      0.844,
+      0.997,
+      0.97,
+      0.984,
+      0.99,
+      0.991,
+      0.968,
+      0.976,
+      0.985,
+      0.983,
+      0.874,
+      0.976,
+      0.965,
+      0.963,
+      0.938,
+      0.966,
+      0.97,
+      0.985,
+      0.963,
+      0.966,
+      0.959,
+      0.994,
+      0.949,
+      0.941,
+      0.932,
+      0.937,
+      0.971,
+      0.999,
+      0.916,
+      0.985,
+      0.948,
+      0.981,
+      0.986,
+      0.959,
+      0.96,
+      0.971,
+      0.933,
+      0.992,
+      0.965,
+      0.954,
+      0.941,
+      0.908,
+      0.842,
+      0.865,
+      0.894,
+      0.886,
+      0.931,
+      0.7,
+      0.356,
+      0.478,
+      0.469,
+      0.262,
+      0.351,
+      0.308,
+      0.296,
+      0.378,
+      0.92,
+      0.993,
+      0.963,
+      0.973,
+      0.871,
+      0.938,
+      0.878,
+      0.9,
+      0.964,
+      0.998,
+      0.959,
+      0.961,
+      0.944,
+      0.958,
+      1.0,
+      0.974,
+      0.9,
+      0.851,
+      0.928,
+      0.905,
+      0.953,
+      0.965,
+      0.986,
+      0.984,
+      0.898,
+      0.968,
+      0.955,
+      0.96,
+      0.932,
+      0.957,
+      0.987,
+      0.925,
+      0.943,
+      0.916,
+      0.948,
+      0.965,
+      0.853,
+      0.917,
+      0.935,
+      0.918,
+      0.971,
+      0.986,
+      0.904,
+      0.958,
+      0.905,
+      0.95,
+      0.956,
+      0.862,
+      0.94,
+      0.849,
+      0.95,
+      0.935,
+      1.0,
+      0.865,
+      0.849,
+      0.868,
+      0.882,
+      0.876,
+      0.866,
+      0.904,
+      0.225,
+      0.199,
+      0.41,
+      0.255,
+      0.514,
+      0.303,
+      0.295,
+      0.416,
+      0.314,
+      0.169,
+      0.006,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "track04_roppongi_tape",
+    "title": "Roppongi Rooftop Tape (1 AM)",
+    "subtitle": "1 AM \u00b7 Slow-burn skyline ballad on warm cassette",
+    "theme": "aoyama",
+    "blurb": "Dreamy 94 BPM slow-jam Synthwave ballad \u2014 Another Warm pad, Deep End analog sub-bass, shimmering Ambient E-Guitar arps, Soft 80s Brass swells, DX7 EP lead, and warm vinyl sheen.",
+    "downloadName": "04_Roppongi_Rooftop_Tape_1AM.mp3",
+    "audio": "audio/04_Roppongi_Rooftop_Tape_1AM.mp3",
+    "bpm": 94,
+    "key": "Cm",
+    "bars": 48,
+    "duration": 125.75,
+    "lufs": -13.97,
+    "peakDb": -0.89,
+    "sections": [
+      {
+        "name": "Tape Intro",
+        "startBar": 1
+      },
+      {
+        "name": "Slow Groove",
+        "startBar": 5
+      },
+      {
+        "name": "Chorus 1",
+        "startBar": 13
+      },
+      {
+        "name": "Skyline Pause",
+        "startBar": 21
+      },
+      {
+        "name": "Verse 2",
+        "startBar": 25
+      },
+      {
+        "name": "Chorus 2",
+        "startBar": 33
+      },
+      {
+        "name": "Cassette Fade",
+        "startBar": 45
+      }
+    ],
+    "tracks": [
+      {
+        "name": "Another Warm Pad",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            49
+          ]
+        ]
+      },
+      {
+        "name": "Deep End Bass",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            5,
+            21
+          ],
+          [
+            25,
+            45
+          ]
+        ]
+      },
+      {
+        "name": "Ambient E-Guitar",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            47
+          ]
+        ]
+      },
+      {
+        "name": "Soft 80s Brass",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            13,
+            21
+          ],
+          [
+            33,
+            45
+          ]
+        ]
+      },
+      {
+        "name": "DX7 EP Ballad",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            49
+          ]
+        ]
+      },
+      {
+        "name": "LinnDrum + Plate",
+        "instrument": "Surge XT + Plate",
+        "kind": "drums",
+        "spans": [
+          [
+            5,
+            21
+          ],
+          [
+            25,
+            45
+          ]
+        ]
+      }
+    ],
+    "peaks": [
+      0.583,
+      0.525,
+      0.635,
+      0.507,
+      0.668,
+      0.574,
+      0.664,
+      0.508,
+      0.411,
+      0.576,
+      0.981,
+      0.961,
+      0.991,
+      0.99,
+      0.989,
+      0.955,
+      0.96,
+      0.971,
+      0.863,
+      0.994,
+      0.976,
+      0.728,
+      0.981,
+      0.926,
+      0.959,
+      0.831,
+      0.992,
+      0.974,
+      0.75,
+      0.976,
+      0.979,
+      0.985,
+      0.855,
+      0.978,
+      0.977,
+      0.88,
+      0.926,
+      0.919,
+      0.712,
+      0.93,
+      0.808,
+      0.983,
+      0.779,
+      0.913,
+      0.991,
+      0.798,
+      0.986,
+      0.925,
+      0.937,
+      0.796,
+      0.936,
+      0.932,
+      0.701,
+      0.953,
+      0.851,
+      0.547,
+      0.904,
+      0.434,
+      0.317,
+      0.38,
+      0.456,
+      0.408,
+      0.381,
+      0.403,
+      0.301,
+      0.281,
+      0.364,
+      0.837,
+      0.926,
+      0.852,
+      0.964,
+      0.975,
+      0.88,
+      0.948,
+      0.992,
+      0.622,
+      0.902,
+      0.914,
+      0.975,
+      0.623,
+      0.938,
+      0.935,
+      0.662,
+      0.979,
+      0.98,
+      0.973,
+      0.75,
+      0.991,
+      0.928,
+      0.568,
+      0.993,
+      0.876,
+      0.851,
+      0.977,
+      0.809,
+      0.936,
+      0.681,
+      0.935,
+      0.964,
+      0.749,
+      0.951,
+      0.942,
+      0.671,
+      0.954,
+      0.968,
+      0.973,
+      0.813,
+      0.915,
+      0.949,
+      0.714,
+      0.925,
+      0.979,
+      0.942,
+      0.852,
+      0.971,
+      1.0,
+      0.759,
+      0.989,
+      0.978,
+      0.711,
+      0.97,
+      0.894,
+      0.888,
+      0.719,
+      0.926,
+      0.37,
+      0.221,
+      0.237,
+      0.379,
+      0.263,
+      0.251,
+      0.445,
+      0.244,
+      0.341,
+      0.375,
+      0.237,
+      0.198,
+      0.021,
+      0.007,
+      0.004
+    ]
+  },
+  {
+    "id": "track05_odaiba_bay",
+    "title": "Odaiba Bay Reflections (2 AM)",
+    "subtitle": "2 AM \u00b7 Harbor lights & dreamy synth flute",
+    "theme": "odaiba",
+    "blurb": "Shimmering 108 BPM midnight-harbor Synth-Pop \u2014 Blue Pad stereo wash, syncopated FM Bass 2, Taped Plucks ripples, Bell Pad shimmer, and Surge XT's airy Dreamy Flute lead.",
+    "downloadName": "05_Odaiba_Bay_Reflections_2AM.mp3",
+    "audio": "audio/05_Odaiba_Bay_Reflections_2AM.mp3",
+    "bpm": 108,
+    "key": "Gm",
+    "bars": 52,
+    "duration": 118.76,
+    "lufs": -14.07,
+    "peakDb": -0.92,
+    "sections": [
+      {
+        "name": "Harbor Intro",
+        "startBar": 1
+      },
+      {
+        "name": "Water Groove",
+        "startBar": 5
+      },
+      {
+        "name": "Verse 1",
+        "startBar": 9
+      },
+      {
+        "name": "Chorus 1",
+        "startBar": 17
+      },
+      {
+        "name": "Bay Drift",
+        "startBar": 25
+      },
+      {
+        "name": "Verse 2",
+        "startBar": 29
+      },
+      {
+        "name": "Final Chorus",
+        "startBar": 37
+      },
+      {
+        "name": "Harbor Fade",
+        "startBar": 49
+      }
+    ],
+    "tracks": [
+      {
+        "name": "Blue Pad",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            53
+          ]
+        ]
+      },
+      {
+        "name": "FM Bass 2",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            5,
+            25
+          ],
+          [
+            29,
+            49
+          ]
+        ]
+      },
+      {
+        "name": "Taped Plucks",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            51
+          ]
+        ]
+      },
+      {
+        "name": "Bell Pad",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            17,
+            25
+          ],
+          [
+            37,
+            49
+          ]
+        ]
+      },
+      {
+        "name": "Dreamy Flute",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            53
+          ]
+        ]
+      },
+      {
+        "name": "LinnDrum + Plate",
+        "instrument": "Surge XT + Plate",
+        "kind": "drums",
+        "spans": [
+          [
+            5,
+            25
+          ],
+          [
+            29,
+            49
+          ]
+        ]
+      }
+    ],
+    "peaks": [
+      0.38,
+      0.599,
+      0.509,
+      0.531,
+      0.487,
+      0.484,
+      0.504,
+      0.467,
+      0.383,
+      0.949,
+      0.97,
+      0.965,
+      0.952,
+      0.952,
+      0.824,
+      0.982,
+      0.918,
+      0.983,
+      0.964,
+      0.941,
+      0.987,
+      0.96,
+      0.977,
+      0.776,
+      0.99,
+      0.957,
+      0.949,
+      0.656,
+      0.936,
+      0.984,
+      0.919,
+      0.598,
+      0.952,
+      0.995,
+      0.951,
+      0.661,
+      0.985,
+      0.952,
+      0.954,
+      0.936,
+      0.648,
+      0.99,
+      0.974,
+      0.933,
+      0.683,
+      0.976,
+      0.954,
+      0.974,
+      0.674,
+      0.946,
+      0.995,
+      0.984,
+      0.615,
+      0.937,
+      0.985,
+      0.948,
+      0.983,
+      0.608,
+      0.955,
+      0.975,
+      0.991,
+      0.643,
+      0.921,
+      0.274,
+      0.366,
+      0.402,
+      0.36,
+      0.281,
+      0.404,
+      0.388,
+      0.361,
+      0.324,
+      0.895,
+      0.925,
+      0.958,
+      0.98,
+      0.954,
+      0.974,
+      0.641,
+      0.954,
+      0.994,
+      0.98,
+      0.644,
+      0.953,
+      0.993,
+      0.989,
+      0.725,
+      0.963,
+      0.945,
+      0.988,
+      0.651,
+      0.986,
+      0.944,
+      0.978,
+      0.964,
+      0.743,
+      0.975,
+      0.983,
+      0.938,
+      0.59,
+      1.0,
+      0.995,
+      0.932,
+      0.711,
+      0.986,
+      0.952,
+      0.958,
+      0.662,
+      0.961,
+      0.992,
+      0.945,
+      0.987,
+      0.931,
+      0.953,
+      0.99,
+      0.969,
+      0.705,
+      0.997,
+      0.93,
+      0.965,
+      0.677,
+      0.968,
+      0.928,
+      0.953,
+      0.637,
+      0.92,
+      0.325,
+      0.318,
+      0.357,
+      0.328,
+      0.226,
+      0.29,
+      0.382,
+      0.36,
+      0.186,
+      0.247,
+      0.263,
+      0.163,
+      0.041,
+      0.011
+    ]
+  },
+  {
+    "id": "track06_rainbow_dawn",
+    "title": "Rainbow Bridge Dawn (4 AM)",
+    "subtitle": "4 AM \u00b7 Empty expressway & first indigo sunrise",
+    "theme": "rainbow",
+    "blurb": "Euphoric 92 BPM sunrise closer \u2014 Roland MKS-70 Warm Pad, gentle analog Bass 3, Taped Plucks horizon shimmer, Soft 80s Brass swells, DX7 EP farewell melody, and warm vinyl.",
+    "downloadName": "06_Rainbow_Bridge_Dawn_4AM.mp3",
+    "audio": "audio/06_Rainbow_Bridge_Dawn_4AM.mp3",
+    "bpm": 92,
+    "key": "F",
+    "bars": 48,
+    "duration": 128.42,
+    "lufs": -14.03,
+    "peakDb": -0.91,
+    "sections": [
+      {
+        "name": "Dawn Intro",
+        "startBar": 1
+      },
+      {
+        "name": "Bridge Pulse",
+        "startBar": 5
+      },
+      {
+        "name": "Sunrise Chorus 1",
+        "startBar": 13
+      },
+      {
+        "name": "Horizon Drift",
+        "startBar": 21
+      },
+      {
+        "name": "Verse 2",
+        "startBar": 25
+      },
+      {
+        "name": "Sunrise Chorus 2",
+        "startBar": 33
+      },
+      {
+        "name": "First Light Fade",
+        "startBar": 45
+      }
+    ],
+    "tracks": [
+      {
+        "name": "MKS-70 Warm Pad",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            49
+          ]
+        ]
+      },
+      {
+        "name": "Analog Bass 3",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            5,
+            21
+          ],
+          [
+            25,
+            45
+          ]
+        ]
+      },
+      {
+        "name": "Taped Plucks",
+        "instrument": "Surge XT",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            47
+          ]
+        ]
+      },
+      {
+        "name": "Soft 80s Brass",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            13,
+            21
+          ],
+          [
+            33,
+            45
+          ]
+        ]
+      },
+      {
+        "name": "DX7 EP Sunrise",
+        "instrument": "Surge XT + Hall",
+        "kind": "instrument",
+        "spans": [
+          [
+            1,
+            49
+          ]
+        ]
+      },
+      {
+        "name": "LinnDrum + Plate",
+        "instrument": "Surge XT + Plate",
+        "kind": "drums",
+        "spans": [
+          [
+            5,
+            21
+          ],
+          [
+            25,
+            45
+          ]
+        ]
+      }
+    ],
+    "peaks": [
+      0.572,
+      0.536,
+      0.5,
+      0.533,
+      0.505,
+      0.555,
+      0.539,
+      0.477,
+      0.285,
+      0.551,
+      0.994,
+      0.938,
+      0.97,
+      0.985,
+      0.984,
+      0.854,
+      0.979,
+      0.957,
+      0.918,
+      0.989,
+      0.971,
+      0.856,
+      0.969,
+      0.985,
+      0.969,
+      0.71,
+      0.993,
+      0.978,
+      0.735,
+      0.925,
+      0.947,
+      1.0,
+      0.966,
+      0.984,
+      0.908,
+      0.831,
+      0.958,
+      0.979,
+      0.748,
+      0.978,
+      0.825,
+      0.988,
+      0.717,
+      0.955,
+      0.926,
+      0.69,
+      0.882,
+      0.946,
+      0.731,
+      0.941,
+      0.911,
+      0.856,
+      0.73,
+      0.911,
+      0.928,
+      0.602,
+      0.93,
+      0.359,
+      0.34,
+      0.357,
+      0.327,
+      0.266,
+      0.36,
+      0.369,
+      0.304,
+      0.163,
+      0.354,
+      0.825,
+      0.952,
+      0.905,
+      0.98,
+      0.965,
+      0.643,
+      1.0,
+      0.991,
+      0.738,
+      0.94,
+      0.946,
+      0.964,
+      0.65,
+      0.941,
+      0.945,
+      0.637,
+      0.958,
+      0.972,
+      0.67,
+      0.992,
+      0.976,
+      0.96,
+      0.616,
+      0.978,
+      0.859,
+      0.902,
+      0.909,
+      0.958,
+      0.974,
+      0.73,
+      0.957,
+      0.868,
+      0.746,
+      0.98,
+      0.985,
+      0.684,
+      0.921,
+      0.924,
+      0.848,
+      0.751,
+      0.996,
+      0.914,
+      0.662,
+      0.922,
+      0.932,
+      0.573,
+      0.996,
+      0.793,
+      0.998,
+      0.586,
+      0.991,
+      0.912,
+      0.603,
+      0.898,
+      0.945,
+      0.688,
+      0.908,
+      0.994,
+      0.317,
+      0.177,
+      0.172,
+      0.364,
+      0.213,
+      0.189,
+      0.346,
+      0.182,
+      0.136,
+      0.32,
+      0.206,
+      0.179,
+      0.07,
+      0.008,
+      0.002
+    ]
+  }
+]
